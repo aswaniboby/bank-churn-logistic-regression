@@ -59,7 +59,6 @@ Evaluate the model using:
 - Confusion Matrix
 - ROC-AUC
 
-Add your actual evaluation results here.
 
 | Metric | Result |
 |---|---|
@@ -71,7 +70,6 @@ Add your actual evaluation results here.
 
 ## 💡 Business Insights
 
-Add findings supported by your analysis:
 
 - Which customer groups have higher churn?
 - Does customer activity influence churn?
@@ -79,8 +77,6 @@ Add findings supported by your analysis:
 - Which factors are most associated with churn?
 
 ## 📸 Visualizations
-
-Add actual screenshots of:
 
 - Churn distribution.
 - Correlation heatmap.
